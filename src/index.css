@@ -1,0 +1,72 @@
+@import "@fontsource-variable/manrope";
+@import "@fontsource/fraunces";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 34 60% 98%;
+    --foreground: 220 22% 16%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 22% 16%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 22% 16%;
+    --primary: 22 63% 49%;
+    --primary-foreground: 40 33% 98%;
+    --secondary: 35 30% 94%;
+    --secondary-foreground: 220 16% 24%;
+    --muted: 35 26% 92%;
+    --muted-foreground: 215 14% 45%;
+    --accent: 155 24% 90%;
+    --accent-foreground: 165 28% 24%;
+    --destructive: 0 72% 52%;
+    --destructive-foreground: 40 33% 98%;
+    --border: 26 22% 84%;
+    --input: 26 22% 84%;
+    --ring: 22 63% 49%;
+    --success: 152 57% 33%;
+    --warning: 32 88% 44%;
+    --danger: 0 72% 52%;
+    --brand: 22 63% 49%;
+    --brand-foreground: 40 33% 98%;
+    --brand-soft: 24 85% 94%;
+    --radius: 1.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-hero-wash text-foreground antialiased;
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer utilities {
+  .surface-gradient {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(251, 247, 242, 0.96) 100%),
+      radial-gradient(circle at top right, rgba(201, 110, 50, 0.12), transparent 28%);
+  }
+
+  .soft-grid {
+    background-image:
+      linear-gradient(rgba(134, 156, 179, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(134, 156, 179, 0.08) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+}
+
